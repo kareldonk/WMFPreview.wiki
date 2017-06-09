@@ -2,7 +2,7 @@ In case WMFPreview doesn't generate thumbnails or previews after installing, bel
 
 ### Check if the correct version is installed
 
-Check that you have installed the correct version of WMFPreview. For 32-bit versions of Windows, run the setup from the x86 folder included in the downloaded ZIP file. For the 64-bit versions of Windows, run the setup from the x64 folder included in the downloaded ZIP file. You can check in the system settings which version of Windows you have. Reboot your computer after installing.
+Check that you have installed the correct version of WMFPreview. Download the latest version from the [releases page](https://github.com/kareldonk/WMFPreview/releases). For 32-bit versions of Windows, run the setup from the x86 folder included in the downloaded ZIP file. For the 64-bit versions of Windows, run the setup from the x64 folder included in the downloaded ZIP file. You can check in the system settings which version of Windows you have. Reboot your computer after installing.
 
 ### Make sure Windows is configured to show thumbnails
 
