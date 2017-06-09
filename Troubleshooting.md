@@ -6,7 +6,7 @@ Check that you have installed the correct version of WMFPreview. Download the la
 
 ### Make sure Windows is configured to show thumbnails
 
-Sometimes Windows disabled thumbnails for performance reasons. Make sure displaying thumbnails is enabled on your computer. [Click here](http://www.online-tech-tips.com/windows-8/thumbnail-previews-not-showing-in-windows-8-explorer/) for details on how to check this.
+Sometimes Windows disables thumbnails for performance reasons. Make sure displaying thumbnails is enabled on your computer. [Click here](http://www.online-tech-tips.com/windows-8/thumbnail-previews-not-showing-in-windows-8-explorer/) for details on how to check this.
 
 ### Known issues
 
