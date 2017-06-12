@@ -8,6 +8,10 @@ Check that you have installed the correct version of WMFPreview. Download the la
 
 Sometimes Windows disables thumbnails for performance reasons. Make sure displaying thumbnails is enabled on your computer. [Click here](http://www.online-tech-tips.com/windows-8/thumbnail-previews-not-showing-in-windows-8-explorer/) for details on how to check this.
 
+### Clear your thumbnail cache
+
+If thumbnails aren't being generated or updated, clearing the Windows thumbnail cache might help. [Click here](https://www.sevenforums.com/tutorials/10797-thumbnail-cache-clear-reset.html) for details on how to do this.
+
 ### Known issues
 
 Thumbnail previews are not generated for files on CD/DVDROM drive. Previews are however displayed in the preview pane in Windows File Explorer if you enable it. If you need thumbnail previews, a solution is to copy the files to hard disk or memory card/stick.
