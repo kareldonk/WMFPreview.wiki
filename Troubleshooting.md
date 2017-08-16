@@ -14,5 +14,5 @@ If thumbnails aren't being generated or updated, clearing the Windows thumbnail 
 
 ### Known issues
 
-Thumbnail previews are not generated for files on CD/DVDROM drive. Previews are however displayed in the preview pane in Windows File Explorer if you enable it. If you need thumbnail previews, a solution is to copy the files to hard disk or memory card/stick.
+* Thumbnail previews are not generated for files on CD/DVDROM drive. Previews are however displayed in the preview pane in Windows File Explorer if you enable it. If you need thumbnail previews, a solution is to copy the files to hard disk or memory card/stick.
 The fact that thumbnails aren't generated and displayed for files on CD/DVDROM drive might be related to Windows settings and performance reasons. This issue is under investigation.
